@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capdecode"
+version = "0.1.0"
+description = "Python client for the CapDecode CAPTCHA solving API — Cloudflare Turnstile, DataDome, AWS WAF and more."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "CapDecode", email = "support@capdecode.net" }]
+keywords = [
+    "turnstile",
+    "turnstile-solver",
+    "turnstile-solver-api",
+    "turnstile-solver-python",
+    "cloudflare-turnstile",
+    "cloudflare-turnstile-solver",
+    "captcha",
+    "captcha-solver",
+    "captcha-solving-api",
+    "datadome",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://capdecode.net"
+Documentation = "https://capdecode.net/docs"
+Source = "https://github.com/Cavid09/cloudflare-turnstile-solver-python"
+Issues = "https://github.com/Cavid09/cloudflare-turnstile-solver-python/issues"
+Changelog = "https://capdecode.net/docs"
+
+[project.scripts]
+capdecode = "capdecode.cli:main"
+
+[tool.setuptools]
+packages = ["capdecode"]
